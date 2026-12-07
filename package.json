@@ -19,7 +19,7 @@
     "lint:fix": "oxlint --fix backend/src frontend/src"
   },
   "devDependencies": {
-    "concurrently": "^10.0.6",
-    "oxlint": "^1.90.0"
+    "concurrently": "^10.1.0",
+    "oxlint": "^1.96.0"
   }
 }
